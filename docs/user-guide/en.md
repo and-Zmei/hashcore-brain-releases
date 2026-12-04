@@ -60,7 +60,7 @@ Good to know:
 
 ![Overview](./images/en/01-overview.webp)
 
-The first screen is the card list. The left menu has two groups: **Knowledge base** (Overview, Knowledge graph, Analytics, Ask Brain) and **For agents** (Skills, Sources and MCP); the project list sits below them. In a narrow window the menu shrinks to icons — the button left of the page title expands it again — and its right edge can be dragged.
+The first screen is the card list. The left menu has two groups: **Knowledge base** (Overview, Knowledge graph, Wiki, Analytics, Ask Brain) and **For agents** (Skills, Sources and MCP); the project list sits below them. In a narrow window the menu shrinks to icons — the button left of the page title expands it again — and its right edge can be dragged.
 
 The working area has three columns:
 
@@ -233,6 +233,8 @@ The passport is shared with the team only when you select it on the Team tab.
 ### Project wiki: a module map and cards about how the code is built
 
 The passport answers "what is this project". The wiki answers a different question: "what is it made of and what does each part do". An agent starting a task does not walk the repository itself but reads the ready card of the part it needs.
+
+![Project wiki](./images/en/15-wiki.webp)
 
 **How to switch it on.** In the Projects row, an entry with a folder on disk has a third checkbox, **Wiki**. The three checkboxes (Commits, Project passport, Wiki) are independent: switch on any of them. A GitHub entry (`owner/repo`) is built too: Brain downloads the archive of the latest commit of the default branch once, reads it from a temporary folder and deletes the folder after the build. It needs a GitHub token (the one the passport uses); a public repository is read without one, but the anonymous limit is small. A repository over 200 MB (set by `WIKI_GITHUB_MAX_MB`) is refused: build its wiki from a local folder. A folder of several repositories is built as one project.
 
