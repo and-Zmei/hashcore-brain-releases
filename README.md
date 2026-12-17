@@ -33,7 +33,7 @@
 | Система | Файл |
 |---|---|
 | macOS (Apple Silicon) | `Hashcore Brain_<версия>_aarch64.dmg` |
-| Windows | `Hashcore Brain_<версия>_x64-setup.exe` или `.msi` |
+| Windows | `Hashcore Brain_<версия>_x64-setup.exe` |
 
 Установленное приложение предлагает обновления само; база и настройки при обновлении сохраняются.
 
